@@ -1,2 +1,2 @@
 # Playwright_Test
-playwright sample project
+playwright sample project with Typescript
